@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>YKS 2025 Öğrenci Analiz Paneli</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="panel">
+      <h1>YKS 2025 Öğrenci Analiz Paneli</h1>
+      <p>Filtrele, ara, ortalamaları gör ve eğlence amaçlı rastgele öğrenci seç. Bu sürüm performans için sayfalama, beklemeli arama ve ayrı veri dosyası kullanır.</p>
+      <div class="badges">
+        <span class="badge" id="recordBadge">Veriler yükleniyor...</span>
+        <span class="badge">GitHub Pages uyumlu</span>
+        <span class="badge">Anlık özet</span>
+      </div>
+      <div class="loading" id="loadingNote">data.json dosyası okunuyor...</div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="filters">
+    <div class="grid">
+      <div><label>Genel arama</label><input id="q" placeholder="Örn: Matematik, Marmara, mühendis..." /></div>
+      <div><label>Favori ders</label><select id="Favori_Ders"><option value="">Tümü</option></select></div>
+      <div><label>Bölge</label><select id="Bölge"><option value="">Tümü</option></select></div>
+      <div><label>Üniversite hedefi</label><select id="Üniversite_Hedefi"><option value="">Tümü</option></select></div>
+      <div><label>Alan</label><select id="Alan"><option value="">Tümü</option></select></div>
+      <div><label>Cinsiyet</label><select id="Cinsiyet"><option value="">Tümü</option></select></div>
+      <div><label>Okul türü</label><select id="Okul_Türü"><option value="">Tümü</option></select></div>
+      <div><label>Meslek hedefi</label><select id="Meslek_Hedefi"><option value="">Tümü</option></select></div>
+    </div>
+    <div class="actions">
+      <button id="randomBtn">🎲 Random öğrenci getir</button>
+      <button class="secondary" id="clearBtn">Filtreleri temizle</button>
+      <span class="pill" id="perfNote">Filtreleme hazır</span>
+    </div>
+    <div class="random" id="randomCard"></div>
+  </section>
+
+  <section class="tablebox">
+    <div class="tablehead"><strong>Öğrenci listesi</strong><span class="small" id="resultInfo"></span></div>
+    <div class="scroll"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+    <div class="footerActions"><button class="secondary" id="prevBtn">Önceki</button><span class="small" id="pageInfo"></span><button class="secondary" id="nextBtn">Sonraki</button></div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
